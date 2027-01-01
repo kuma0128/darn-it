@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="34" viewBox="0 0 178 34">
+ <defs>
+   <path id="x" d="m-1 -1 2 2m0 -2-2 2" stroke="currentColor" fill="none" stroke-width="1.15" stroke-linecap="round"/>
+   <g id="arm">
+     <use href="#x" y="-3"/><use href="#x" y="-6"/><use href="#x" y="-9"/><use href="#x" y="-12"/>
+     <use href="#x" x="3" y="-9"/><use href="#x" x="-3" y="-9"/>
+     <use href="#x" x="6" y="-12"/><use href="#x" x="-6" y="-12"/>
+     <use href="#x" x="3" y="-3"/><use href="#x" x="6" y="-6"/>
+   </g>
+   <g id="flake"><use href="#x"/><use href="#arm"/><use href="#arm" transform="rotate(90)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(270)"/></g>
+   <g id="d"><use href="#x" y="-6"/><use href="#x" y="6"/><use href="#x" x="-3" y="-3"/><use href="#x" x="3" y="-3"/><use href="#x" x="-6"/><use href="#x"/><use href="#x" x="6"/><use href="#x" x="-3" y="3"/><use href="#x" x="3" y="3"/></g>
+   <g id="fir" stroke="currentColor" stroke-width="3" stroke-dasharray="2 1">
+      <path d="M-1-12h2M-4-9h8M-7-6H7M-4-3h8M-7 0H7M-10 3h20M-7 6H7M-10 9h20M-1 12h2"/>
+   </g>
+ </defs>
+ <g color="#ffefcc">
+   <use href="#flake" x="17" y="17"/><use href="#fir" x="61" y="17"/>
+   <use href="#flake" x="106" y="17"/><use href="#fir" x="150" y="17"/>
+ </g>
+ <g color="#ffc75e"><use href="#d" x="39" y="17"/><use href="#d" x="83" y="17"/><use href="#d" x="128" y="17"/><use href="#d" x="172" y="17"/></g>
+</svg>

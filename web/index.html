@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#083d34">
+<title>Darn It! — A mending agent for broken Markdown links</title>
+<meta name="description" content="Turn a GitHub repository's broken links into holes in an ugly sweater. Find missing files and sections, choose the right repairs, and download a Git-tested patch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Darn It! From 404 to 200, one stitch at a time.">
+<meta property="og:description" content="A personal agent on Fly Sprites that mends Markdown links and remembers your choices. Try the three-hole North Pole demo.">
+<meta property="og:image" content="https://darn-it-caxi5.sprites.app/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Darn It! A red Christmas sweater with a knitted 404 and a startled reindeer.">
+<meta property="og:url" content="https://darn-it-caxi5.sprites.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/yarn.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/fonts/fraunces.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/404.webp">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="i-retry" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4c-1 0-1-1-1-2V5q0-2 2-2h9q2 0 2 2v1"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="5" rx="1.3"/><path d="M4 13v8h16v-8M12 8v13m0-13c-12 0-6-11-2-4l2 4c12 0 6-11 2-4l-2 4Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-2-3 2-2a4 4 0 0 1 6 6l-3 3a4 4 0 0 1-4 .9m-2-5.8a4 4 0 0 0-4 .9l-3 3a4 4 0 0 0 6 6l2-2"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="11" cy="12" r="8"/><path d="M4 14Q8 7 16 6M6 18Q10 9 18 9M10 20q3-7 9-7M5 8l3 2M8 5l4 3M15 19q4 3 7 0"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c.6 8.8 3 11 12 12-9 .9-11.4 3.3-12 12C11 15.3 8.7 13 0 12 8.7 11 11 8.8 12 0Z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 1v22M2.5 6.5l19 11m0-11-19 11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1 1-4m13 9-4 1-1 4M16 5l1 4 4 1M3 14l4 1 1 4"/></symbol>
+</svg>
+<div class="knit trim" aria-hidden="true"></div>
+<div class="sky" aria-hidden="true"></div>
+<header>
+ <a class="brand" href="/" data-action="home"><img src="/yarn.svg" alt="" width="48" height="48">Darn It!</a>
+ <nav aria-label="Main">
+  <button class="quiet" data-action="about">How it works</button>
+  <a class="source" href="https://github.com/kuma0128/darn-it" target="_blank" rel="noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+ </nav>
+</header>
+<main id="main" class="landing">
+ <section id="work" aria-label="Link mending"></section>
+ <aside id="dress" aria-label="The ugly sweater">
+   <div class="stars" aria-hidden="true"></div>
+   <div id="garment">
+    <img class="knitwear sad" src="/404.webp" width="1387" height="1134" fetchpriority="high" alt="A startled woolly reindeer under a tangle of lights on a bright red 404 sweater.">
+    <img class="knitwear happy" src="/200.webp" width="1387" height="1134" alt="A grinning reindeer on the mended 200 sweater." aria-hidden="true">
+    <div class="lights" aria-hidden="true"></div>
+    <div id="holes"></div>
+   </div>
+   <div id="caption"></div>
+ </aside>
+</main>
+<div id="announce" role="status" class="sr"></div>
+<footer>
+ <span><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg> Hack-mas 2026</span>
+ <span>Runs on <a href="https://fly.io/sprites/" target="_blank" rel="noreferrer">Fly.io Sprites</a> <span class="sep">✦</span> Uses <a href="https://www.pinecone.io/" target="_blank" rel="noreferrer">Pinecone</a></span>
+</footer>
+<div class="knit trim" aria-hidden="true"></div>
+<dialog id="popup" aria-labelledby="modal-title">
+ <div class="modal-head"><h2 id="modal-title"></h2><button type="button" class="round" data-action="close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+ <div id="modal-content"></div>
+</dialog>
+<noscript>This mending table needs JavaScript to run the GitHub scan. <a href="https://github.com/kuma0128/darn-it">Read about the agent on GitHub.</a></noscript>
+</body>
+</html>
