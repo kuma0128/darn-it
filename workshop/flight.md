@@ -4,7 +4,7 @@
 
 Call the workshop on the jingle channel. Ring twice, then listen.
 
-## Landing in heavy fog
+## Touchdown in poor visibility
 
 Turn on the red nose and follow the line of lights across the snow.
 
